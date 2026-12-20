@@ -1,0 +1,1006 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light">
+<meta name="description" content="宅建・簿記・FPの通信講座を料金・合格実績の公表内容・質問サポート・教材形式で比較。合格率の算出条件の違いも明記した、資格えらびの比較メモです。">
+<link rel="icon" href="data:,">
+<title>資格通信講座の比較メモ（宅建・簿記・FP）｜資格えらび</title>
+<style>
+:root{
+  --paper:#fbfaf7; --ink:#37352f; --ink2:#6f6e69; --ink3:#9b9a97;
+  --tag:#f1f0ec; --line:#e9e8e3; --line2:#dedcd4; --hover:#f4f3ef;
+  --accent:#2e6f5e; --accent-bg:#e7f0ec; --warn-bg:#fbf3db; --warn-ink:#7a5c14;
+  --btn:#37352f; --btn-ink:#fff;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);
+  font-family:-apple-system,BlinkMacSystemFont,"Hiragino Kaku Gothic ProN","Hiragino Sans","Noto Sans JP","Yu Gothic UI",Meiryo,sans-serif;
+  font-size:16px;line-height:1.75;-webkit-font-smoothing:antialiased;
+  padding-bottom:max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px));}
+a{color:inherit}
+button{font:inherit;cursor:pointer;min-height:36px}
+.num{font-variant-numeric:tabular-nums;letter-spacing:.01em}
+
+/* top bar */
+.topbar{position:sticky;top:0;z-index:20;background:rgba(251,250,247,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.topbar-in{max-width:1120px;margin:0 auto;padding:0 20px;display:flex;align-items:center;gap:18px;min-height:52px;flex-wrap:wrap}
+.brand{font-weight:700;font-size:16px;text-decoration:none;display:flex;align-items:center;gap:8px;padding:6px 0}
+.brand .mark{width:22px;height:22px;border:1.5px solid var(--ink);border-radius:5px;display:grid;place-items:center;font-size:12px;font-weight:700}
+nav.cats{display:flex;gap:2px;flex-wrap:wrap;margin-left:auto}
+nav.cats>a,nav.cats>span{font-size:14px;color:var(--ink2);text-decoration:none;padding:8px 10px;border-radius:6px;display:inline-flex;align-items:center;gap:6px;min-height:36px}
+nav.cats>a{color:var(--ink);font-weight:600;background:var(--tag)}
+nav.cats>span{cursor:default}
+.soon{font-size:10.5px;background:var(--tag);color:var(--ink3);border-radius:999px;padding:1px 7px;line-height:1.6}
+
+.wrap{max-width:1120px;margin:0 auto;padding:0 20px}
+.layout{display:grid;grid-template-columns:minmax(0,1fr) 288px;gap:48px;align-items:start}
+main{min-width:0;padding-bottom:8px}
+aside{position:sticky;top:76px;padding-top:56px}
+
+/* hero as a note page */
+.hero{padding:52px 0 8px}
+.crumb{font-size:13px;color:var(--ink3);margin:0 0 14px}
+.crumb b{color:var(--ink2);font-weight:600}
+h1{font-size:clamp(30px,5.2vw,44px);line-height:1.28;font-weight:750;letter-spacing:-.01em;margin:0 0 14px}
+.lede{font-size:16.5px;color:var(--ink2);margin:0 0 26px;max-width:42em}
+.props{border-top:1px solid var(--line);margin:0 0 8px}
+.props div{display:grid;grid-template-columns:132px 1fr;gap:12px;padding:9px 2px;border-bottom:1px solid var(--line);font-size:14.5px}
+.props dt{color:var(--ink3)}
+.props dd{margin:0}
+.chip{display:inline-block;background:var(--tag);border-radius:5px;padding:1px 9px;font-size:13px;line-height:1.9;margin-right:4px}
+.chip.green{background:var(--accent-bg);color:var(--accent)}
+.chip.amber{background:var(--warn-bg);color:var(--warn-ink)}
+
+.callout{background:var(--warn-bg);border-radius:8px;padding:16px 18px;margin:26px 0 6px;font-size:14.5px;line-height:1.8}
+.callout b{color:var(--warn-ink)}
+.callout p{margin:0}
+
+h2{font-size:24px;font-weight:720;margin:52px 0 6px;letter-spacing:-.005em}
+h2 .no{color:var(--ink3);font-size:15px;font-weight:600;margin-right:10px;vertical-align:2px}
+.sub{color:var(--ink2);font-size:14.5px;margin:0 0 18px}
+h3{font-size:18px;font-weight:700;margin:0}
+
+/* filter tags */
+.filters{display:flex;flex-wrap:wrap;gap:8px;margin:20px 0 6px}
+.filters button{border:1px solid var(--line2);background:transparent;color:var(--ink2);
+  border-radius:999px;padding:6px 16px;font-size:14px;line-height:1.5}
+.filters button:hover{background:var(--hover)}
+.filters button[aria-pressed="true"]{background:var(--ink);border-color:var(--ink);color:#fff;font-weight:600}
+.filter-note{font-size:13px;color:var(--ink3);margin:8px 0 0;min-height:1.6em}
+
+/* comparison table */
+table{width:100%;border-collapse:collapse;font-size:14.5px;margin-top:14px}
+caption{text-align:left;font-size:13px;color:var(--ink3);padding:0 0 8px}
+th,td{border-bottom:1px solid var(--line);padding:13px 12px 13px 2px;text-align:left;vertical-align:top;line-height:1.65}
+thead th{font-size:12.5px;color:var(--ink3);font-weight:600;border-bottom:1px solid var(--line2);padding-top:6px;padding-bottom:8px;white-space:nowrap}
+thead th button{border:0;background:none;padding:4px 2px;color:inherit;font-size:inherit;font-weight:inherit;min-height:32px}
+thead th button:hover{color:var(--ink);text-decoration:underline;text-underline-offset:3px}
+tbody th{font-size:16px;font-weight:700;white-space:nowrap}
+tbody th small{display:block;font-size:12px;color:var(--ink3);font-weight:500;white-space:normal}
+.price{font-size:17px;font-weight:720;white-space:nowrap}
+.price small{font-size:12px;color:var(--ink3);font-weight:500}
+.rate{font-weight:700;white-space:nowrap}
+.rate-note{display:block;font-size:12px;color:var(--ink3);font-weight:400;white-space:normal;max-width:15em}
+tr[hidden],article[hidden]{display:none}
+.tbl-foot{font-size:12.5px;color:var(--ink3);margin-top:10px;line-height:1.8}
+
+/* course entries */
+.course{border-top:1px solid var(--line2);padding:30px 0 34px}
+.course:first-of-type{border-top:0;padding-top:8px}
+.course-head{display:flex;align-items:baseline;gap:14px;flex-wrap:wrap}
+.course-head h3{font-size:21px}
+.course-head .tagline{color:var(--ink2);font-size:14.5px}
+.course-tags{margin:10px 0 4px}
+.plans{margin:16px 0 4px;border-top:1px solid var(--line)}
+.plans div{display:flex;justify-content:space-between;gap:16px;padding:9px 2px;border-bottom:1px solid var(--line);font-size:14.5px}
+.plans dt{color:var(--ink2)}
+.plans dd{margin:0;font-weight:700;white-space:nowrap}
+.plans dd small{color:var(--ink3);font-weight:500}
+.facts{display:grid;grid-template-columns:1fr 1fr;gap:4px 36px;margin:16px 0 0;padding:0;list-style:none;font-size:14.5px}
+.facts li{padding:7px 0;border-bottom:1px dotted var(--line2);display:flex;gap:10px}
+.facts .k{color:var(--ink3);flex:0 0 84px}
+.fit{margin:16px 0 0;font-size:15px}
+.fit b{background:linear-gradient(transparent 62%,#f3e5b8 62%);font-weight:700}
+.course-foot{display:flex;align-items:center;gap:14px;flex-wrap:wrap;margin-top:20px}
+.cta{display:inline-flex;align-items:center;gap:8px;background:var(--btn);color:var(--btn-ink);
+  text-decoration:none;font-size:14.5px;font-weight:600;border-radius:7px;padding:10px 20px;min-height:44px}
+.cta:hover{background:#23211d}
+.src-link{font-size:13.5px;color:var(--ink2);text-underline-offset:3px;padding:8px 2px;display:inline-block}
+
+/* guide */
+.guide{margin:0;padding:0;list-style:none;counter-reset:g}
+.guide li{counter-increment:g;display:grid;grid-template-columns:40px 1fr;gap:6px;padding:18px 0;border-bottom:1px solid var(--line)}
+.guide li::before{content:counter(g);width:28px;height:28px;border:1px solid var(--line2);border-radius:50%;
+  display:grid;place-items:center;font-size:13.5px;font-weight:700;color:var(--ink2);margin-top:2px}
+.guide h3{font-size:16.5px;margin-bottom:2px}
+.guide p{margin:0;color:var(--ink2);font-size:14.5px}
+
+/* faq */
+details{border-bottom:1px solid var(--line)}
+details:first-of-type{border-top:1px solid var(--line)}
+summary{cursor:pointer;font-weight:650;font-size:15.5px;padding:16px 28px 16px 2px;list-style:none;position:relative;min-height:44px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";position:absolute;right:6px;top:14px;color:var(--ink3);font-size:19px;font-weight:400}
+details[open] summary::after{content:"−"}
+details p{margin:0 0 18px;color:var(--ink2);font-size:14.5px;max-width:44em}
+
+/* ad placeholders */
+.ad{border:1px dashed var(--line2);border-radius:8px;background:#fff;padding:22px 18px;text-align:center;color:var(--ink3)}
+.ad .ad-label{font-size:10.5px;letter-spacing:.14em;text-transform:uppercase}
+.ad p{margin:8px 0 0;font-size:13px;line-height:1.7}
+aside .ad{min-height:250px;display:flex;flex-direction:column;justify-content:center}
+.ad-wide{margin:52px 0 0;padding:30px 18px}
+.toc{margin-top:28px;font-size:14px}
+.toc p{font-size:12px;color:var(--ink3);letter-spacing:.1em;margin:0 0 8px}
+.toc a{display:block;color:var(--ink2);text-decoration:none;padding:7px 8px;border-radius:6px;min-height:36px}
+.toc a:hover{background:var(--hover);color:var(--ink)}
+
+/* sources / footer */
+.sources{font-size:13.5px;color:var(--ink2);padding-left:1.3em;margin:0}
+.sources li{margin:6px 0}
+.sources a{text-underline-offset:3px;word-break:break-all}
+footer{border-top:1px solid var(--line);margin-top:64px;padding:26px 0 44px;font-size:13px;color:var(--ink3)}
+footer .wrap{display:flex;gap:10px 28px;flex-wrap:wrap;justify-content:space-between}
+footer p{margin:0}
+
+@media (max-width:900px){
+  .layout{grid-template-columns:1fr;gap:0}
+  aside{position:static;padding:8px 0 0;order:2}
+  aside .toc{display:none}
+  aside .ad{min-height:0}
+  .hero{padding-top:36px}
+}
+@media (max-width:640px){
+  .wrap,.topbar-in{padding-left:16px;padding-right:16px}
+  nav.cats{margin-left:0}
+  .props div{grid-template-columns:104px 1fr}
+  .facts{grid-template-columns:1fr}
+  /* table -> stacked entries, no sideways scroll */
+  thead{display:none}
+  table,tbody,tr,td,tbody th,caption{display:block;width:100%}
+  tbody tr{border-bottom:1px solid var(--line2);padding:16px 0 12px}
+  tbody th{border:0;padding:0 0 8px;font-size:17px}
+  td{border:0;padding:5px 0;display:grid;grid-template-columns:104px 1fr;gap:10px}
+  td::before{content:attr(data-label);color:var(--ink3);font-size:12.5px;padding-top:2px}
+  .rate-note{max-width:none}
+}
+.page[hidden]{display:none}
+nav.cats>button{font-size:14px;color:var(--ink2);background:none;border:0;text-decoration:none;padding:8px 10px;border-radius:6px;display:inline-flex;align-items:center;gap:6px;min-height:36px}
+nav.cats>button:hover{background:var(--hover);color:var(--ink)}
+nav.cats>button[aria-current="page"]{color:var(--ink);font-weight:600;background:var(--tag)}
+.toc[hidden]{display:none}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+<link rel="canonical" href="https://tyadr18.github.io/shikaku-erabi/">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://tyadr18.github.io/shikaku-erabi/">
+</head>
+<body>
+
+<header class="topbar">
+  <div class="topbar-in">
+    <a class="brand" href="#takken" data-page-link="takken"><span class="mark" aria-hidden="true">資</span>資格えらび</a>
+    <nav class="cats" aria-label="資格カテゴリ">
+      <button type="button" data-page="takken" aria-current="page">宅建</button>
+      <button type="button" data-page="boki">簿記</button>
+      <button type="button" data-page="fp">FP</button>
+      <span>ITパスポート <span class="soon">準備中</span></span>
+    </nav>
+  </div>
+</header>
+
+<div class="wrap layout" id="top">
+<main>
+<div class="page" id="page-takken">
+
+  <section class="hero">
+    <p class="crumb">資格えらび / <b>宅建</b> / 通信講座比較</p>
+    <h1>宅建通信講座メモ<br>2027年合格目標・4社比較</h1>
+    <p class="lede">料金は1万円台から10万円台まで開きがあります。ただし、安い講座と高い講座では「質問できる回数」「紙のテキスト」「返金・特典の条件」がまるで違います。このページは、2027年の宅建試験に向けて主要4社の公式表示を並べ、数字の読み方まで含めて整理したメモです。</p>
+    <dl class="props">
+      <div><dt>対象試験</dt><dd>宅地建物取引士（宅建士）試験・2027年度 <span class="chip">例年10月第3日曜・日程未公表</span></dd></div>
+      <div><dt>前年度の実績</dt><dd>2025年度 合格率 <span class="num">18.7%</span>／受験者 <span class="num">245,462</span>人</dd></div>
+      <div><dt>比較する講座</dt><dd><span class="chip">スタディング</span><span class="chip">フォーサイト</span><span class="chip">アガルート</span><span class="chip">ユーキャン</span></dd></div>
+      <div><dt>価格の確認時点</dt><dd>2026年11月時点の各社公式表示（税込）。キャンペーンで変わるため、申込前に公式で再確認してください</dd></div>
+      <div><dt>最終更新</dt><dd>2026年12月20日</dd></div>
+    </dl>
+
+    <div class="callout" role="note">
+      <p><b>合格率の数字は、そのまま比べられません。</b>フォーサイトの75.0%は確認テスト・学力テストの条件を満たした受講生だけ、アガルートの77.01%は一発合格率の公表値、ユーキャンの48.7%は2025年度の公表値、スタディングは合格率ではなく合格者数（1,230名）の公表です。分母の取り方が各社で違うので、このページでは順位付けをせず、算出条件を併記しています。</p>
+    </div>
+  </section>
+
+  <section aria-labelledby="h-compare">
+    <h2 id="h-compare"><span class="no">01</span>比較表</h2>
+    <p class="sub">気になる条件のタグを押すと、表と下の講座詳細が絞り込まれます。表の見出し（料金・合格実績）でも並べ替えできます。</p>
+
+    <div class="filters" role="group" aria-label="条件で絞り込む">
+      <button type="button" data-filter="all" aria-pressed="true">すべて</button>
+      <button type="button" data-filter="price" aria-pressed="false">価格が安い順</button>
+      <button type="button" data-filter="rate" aria-pressed="false">合格率を公表</button>
+      <button type="button" data-filter="paper" aria-pressed="false">紙テキストあり</button>
+      <button type="button" data-filter="phone" aria-pressed="false">スマホ完結</button>
+    </div>
+    <p class="filter-note" id="filterNote" aria-live="polite"></p>
+
+    <table id="compareTable">
+      <caption>宅建通信講座4社の料金・合格実績・サポート比較（2026年11月時点・税込）</caption>
+      <thead>
+        <tr>
+          <th scope="col">講座</th>
+          <th scope="col"><button type="button" data-sort="price">最安プラン ↕</button></th>
+          <th scope="col">主力プラン</th>
+          <th scope="col"><button type="button" data-sort="rate">合格実績（公表値） ↕</button></th>
+          <th scope="col">質問サポート</th>
+          <th scope="col">向いている人</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr data-id="studying" data-price="14960" data-rate="" data-tags="paper phone">
+          <th scope="row">スタディング<small>スマホ中心の動画講座</small></th>
+          <td data-label="最安プラン"><span class="price num">14,960<small>円</small></span><span class="rate-note">ミニマム（ペーパーレス）</span></td>
+          <td data-label="主力プラン">スタンダード <span class="num">19,800</span>円<span class="rate-note">冊子付 24,800円／コンプリート 24,800円〜</span></td>
+          <td data-label="合格実績"><span class="rate num">合格者 1,230名</span><span class="rate-note">2025年度。合格率は非公表（合格体験記提出者ベース）</span></td>
+          <td data-label="質問">AI質問24時間＋講師へのQAチケット<span class="rate-note">チケットはコンプリートに付属、他は有料オプション</span></td>
+          <td data-label="向いている人">費用を抑え、スキマ時間にスマホで進めたい人</td>
+        </tr>
+        <tr data-id="foresight" data-price="19800" data-rate="75.0" data-tags="rate paper phone">
+          <th scope="row">フォーサイト<small>フルカラーテキスト＋eラーニング</small></th>
+          <td data-label="最安プラン"><span class="price num">19,800<small>円</small></span><span class="rate-note">デジタルプラン</span></td>
+          <td data-label="主力プラン">バリューセット <span class="num">59,800〜69,800</span>円<span class="rate-note">DVD付は78,800円。送料別</span></td>
+          <td data-label="合格実績"><span class="rate num">75.0%</span><span class="rate-note">2025年度。確認テスト・学力テストの条件を満たし受験番号を提出した受講生のみで算出（全国平均18.67%）</span></td>
+          <td data-label="質問">バリューセットは回数無制限<span class="rate-note">eライブスタディ（双方向ライブ講義）あり</span></td>
+          <td data-label="向いている人">紙テキストと質問無制限で、返金保証の条件にも挑戦したい人</td>
+        </tr>
+        <tr data-id="agaroot" data-price="54780" data-rate="77.01" data-tags="rate paper phone">
+          <th scope="row">アガルート<small>オンライン講義＋フォロー制度</small></th>
+          <td data-label="最安プラン"><span class="price num">54,780<small>円</small></span><span class="rate-note">入門カリキュラム／ライト</span></td>
+          <td data-label="主力プラン">入門カリキュラム／フル <span class="num">107,800</span>円</td>
+          <td data-label="合格実績"><span class="rate num">77.01%</span><span class="rate-note">一発合格率の公表値。算出条件は公式ページで確認を</span></td>
+          <td data-label="質問">フルは30回まで<span class="rate-note">ライトは10回まで</span></td>
+          <td data-label="向いている人">初学者で、直前期の答練まで一式任せたい人</td>
+        </tr>
+        <tr data-id="ucan" data-price="64000" data-rate="48.7" data-tags="rate paper">
+          <th scope="row">ユーキャン<small>紙テキスト＋添削の通信教育</small></th>
+          <td data-label="最安プラン"><span class="price num">64,000<small>円</small></span><span class="rate-note">一括払い。分割4,980円×13回（総計64,740円）</span></td>
+          <td data-label="主力プラン">宅地建物取引士講座 <span class="num">64,000</span>円<span class="rate-note">1コースのみ</span></td>
+          <td data-label="合格実績"><span class="rate num">48.7%</span><span class="rate-note">2025年度の公表値。算出条件は公式ページで確認を</span></td>
+          <td data-label="質問">1日3問まで＋添削7回<span class="rate-note">模擬試験1回を含む</span></td>
+          <td data-label="向いている人">紙のテキストと添削で、自分のペースで着実に進めたい人</td>
+        </tr>
+      </tbody>
+    </table>
+    <p class="tbl-foot">※ 合格率は各社の算出条件が異なるため、単純な高低比較はできません。スタディングは合格率ではなく合格者数の公表です。料金は2026年11月時点の公式表示（税込）で、キャンペーン・割引制度により変わります。</p>
+  </section>
+
+  <section aria-labelledby="h-courses">
+    <h2 id="h-courses"><span class="no">02</span>講座ごとの詳細</h2>
+    <p class="sub">プランの内訳と、返金・特典の「条件」まで含めて書いています。特典は条件を満たした場合のみ対象です。</p>
+
+    <article class="course" data-id="studying" data-tags="paper phone">
+      <div class="course-head"><h3>スタディング</h3><span class="tagline">4社で最安。スマホ完結を前提に設計された講座</span></div>
+      <p class="course-tags"><span class="chip green">スマホ完結</span><span class="chip">冊子テキストは有料オプション</span><span class="chip">合格で3,000円分ギフト</span></p>
+      <dl class="plans">
+        <div><dt>ミニマム（ペーパーレス）</dt><dd class="num">14,960円</dd></div>
+        <div><dt>スタンダード</dt><dd class="num">19,800円 <small>／冊子付 24,800円</small></dd></div>
+        <div><dt>コンプリート</dt><dd class="num">24,800円 <small>／冊子付 29,800円</small></dd></div>
+      </dl>
+      <ul class="facts">
+        <li><span class="k">学び方</span><span>スマホ中心の動画講義＋WEBテキスト。冊子版テキストはスタンダード以上の有料版に付属</span></li>
+        <li><span class="k">質問</span><span>AIへの質問は24時間、講師への質問はQAチケット制（コンプリートに付属）</span></li>
+        <li><span class="k">合格実績</span><span>2025年度の合格者1,230名を公表。合格率は公表していない</span></li>
+        <li><span class="k">特典</span><span>合格で3,000円分のギフト（条件あり）</span></li>
+      </ul>
+      <p class="fit"><b>向いている人：</b>とにかく費用を抑えたい人、通勤などのスキマ時間にスマホで回したい人。逆に、つまずくたびに講師へ聞きたい人はQAチケットの追加費用を見込んでおく必要があります。</p>
+      <div class="course-foot">
+        <a class="cta" href="https://studying.jp/takken/" target="_blank" rel="noopener">公式サイトで確認</a>
+        <a class="src-link" href="https://studying.jp/takken/price.html" target="_blank" rel="noopener">出典：スタディング公式 価格ページ</a>
+      </div>
+    </article>
+
+    <article class="course" data-id="foresight" data-tags="rate paper phone">
+      <div class="course-head"><h3>フォーサイト</h3><span class="tagline">合格点主義のフルカラーテキストと、条件付き全額返金保証</span></div>
+      <p class="course-tags"><span class="chip">紙テキスト（バリューセット）</span><span class="chip">質問無制限（バリューセット）</span><span class="chip amber">全額返金は条件あり</span></p>
+      <dl class="plans">
+        <div><dt>デジタルプラン</dt><dd class="num">19,800円</dd></div>
+        <div><dt>バリューセット1〜3</dt><dd class="num">59,800〜69,800円</dd></div>
+        <div><dt>バリューセット3＋DVD</dt><dd class="num">78,800円</dd></div>
+      </dl>
+      <ul class="facts">
+        <li><span class="k">学び方</span><span>フルカラーテキスト＋eラーニング「ManaBun」。デジタルプランは画面中心、バリューセットは紙教材付き</span></li>
+        <li><span class="k">質問</span><span>バリューセットは回数無制限。双方向ライブ講義「eライブスタディ」あり</span></li>
+        <li><span class="k">合格実績</span><span>2025年度 75.0%（全国平均18.67%）。ただし確認テスト・学力テストの条件を満たし、受験番号を提出した受講生のみで算出した数字</span></li>
+        <li><span class="k">返金保証</span><span>バリューセット3のみ対象。確認テスト全て100点・学力テスト上位37%・受験票提出などの条件を満たして不合格の場合に全額返金</span></li>
+      </ul>
+      <p class="fit"><b>向いている人：</b>紙のテキストで学びたい人、質問を遠慮なくしたい人。返金保証は「条件を満たす学習を続けた人」向けの制度なので、保証目当てだけで選ぶと条件の厳しさに驚くかもしれません。</p>
+      <div class="course-foot">
+        <a class="cta" href="https://www.foresight.jp/takken/" target="_blank" rel="noopener">公式サイトで確認</a>
+        <a class="src-link" href="https://www.foresight.jp/takken/" target="_blank" rel="noopener">出典：フォーサイト公式 宅建士講座ページ</a>
+      </div>
+    </article>
+
+    <article class="course" data-id="agaroot" data-tags="rate paper phone">
+      <div class="course-head"><h3>アガルート</h3><span class="tagline">講義・演習・フォローを一式そろえた高価格帯の講座</span></div>
+      <p class="course-tags"><span class="chip">オンライン講義</span><span class="chip">質問30回（フル）</span><span class="chip amber">合格特典は条件あり</span></p>
+      <dl class="plans">
+        <div><dt>入門カリキュラム／ライト</dt><dd class="num">54,780円</dd></div>
+        <div><dt>入門カリキュラム／フル</dt><dd class="num">107,800円</dd></div>
+      </dl>
+      <ul class="facts">
+        <li><span class="k">学び方</span><span>オンライン講義＋テキスト＋過去問演習。フルは直前期の答練・模擬試験まで含む</span></li>
+        <li><span class="k">質問</span><span>フルは30回まで、ライトは10回まで</span></li>
+        <li><span class="k">合格実績</span><span>一発合格率77.01%を公表。算出条件の詳細は公式ページで確認を</span></li>
+        <li><span class="k">合格特典</span><span>フル受講生が合格した場合、全額返金かお祝い金1万円のいずれか（実名公開など条件あり）</span></li>
+      </ul>
+      <p class="fit"><b>向いている人：</b>初めて宅建を学び、教材選びや勉強法で迷わず最後まで任せたい人。価格は4社で最も高いので、ライトとの差（質問回数・答練・合格特典の対象かどうか）を納得してから選ぶのがおすすめです。</p>
+      <div class="course-foot">
+        <a class="cta" href="https://www.agaroot.jp/takken/cr01/" target="_blank" rel="noopener">公式サイトで確認</a>
+        <a class="src-link" href="https://www.agaroot.jp/takken/cr01/" target="_blank" rel="noopener">出典：アガルート公式 入門カリキュラムページ</a>
+      </div>
+    </article>
+
+    <article class="course" data-id="ucan" data-tags="rate paper">
+      <div class="course-head"><h3>ユーキャン</h3><span class="tagline">紙テキスト6冊と添削7回、通信教育の王道スタイル</span></div>
+      <p class="course-tags"><span class="chip">紙テキスト6冊</span><span class="chip">添削7回</span><span class="chip">分割払い可</span></p>
+      <dl class="plans">
+        <div><dt>宅地建物取引士講座（一括）</dt><dd class="num">64,000円</dd></div>
+        <div><dt>分割払い</dt><dd class="num">4,980円×13回 <small>（総計64,740円）</small></dd></div>
+      </dl>
+      <ul class="facts">
+        <li><span class="k">学び方</span><span>基礎テキスト3冊＋実戦テキスト3冊の紙教材が中心。動画講義とWEBテストも併用できる</span></li>
+        <li><span class="k">質問・添削</span><span>質問は1日3問まで。添削課題は模擬試験1回を含む全7回</span></li>
+        <li><span class="k">合格実績</span><span>2025年度の合格率48.7%を公表。算出条件の詳細は公式ページで確認を</span></li>
+        <li><span class="k">標準期間</span><span>6か月。教材費・指導費・送料込みの料金体系</span></li>
+      </ul>
+      <p class="fit"><b>向いている人：</b>画面より紙で読みたい人、添削で定期的に「提出する締切」があったほうが続く人。スマホだけで完結させたい人には教材の持ち運びが負担になるかもしれません。</p>
+      <div class="course-foot">
+        <a class="cta" href="https://shikaku.news.mynavi.jp/takken/" target="_blank" rel="noopener">料金・条件の詳細を確認</a>
+        <a class="src-link" href="https://shikaku.news.mynavi.jp/takken/" target="_blank" rel="noopener">出典：マイナビニュース資格 宅建通信講座比較（公式表示を確認した第三者記事）</a>
+      </div>
+    </article>
+  </section>
+
+  <section aria-labelledby="h-guide">
+    <h2 id="h-guide"><span class="no">03</span>選び方ガイド</h2>
+    <p class="sub">迷ったら、この順番で決めると失敗しにくいです。</p>
+    <ol class="guide">
+      <li><div><h3>まず「学ぶ場所」を決める</h3><p>通勤・スキマ時間が中心ならスマホ完結型（スタディング、フォーサイトのデジタルプラン、アガルート）。自宅の机でじっくりなら紙テキスト型（ユーキャン、フォーサイトのバリューセット）が続きやすいです。</p></div></li>
+      <li><div><h3>質問の頻度を正直に見積もる</h3><p>独学で調べて進めるタイプなら質問回数は少なくて済みます。つまずくたびに聞きたいなら、回数無制限（フォーサイトのバリューセット）か、1日3問まで聞けるユーキャンが安心です。チケット制は追加費用が積み上がります。</p></div></li>
+      <li><div><h3>合格率の数字は「分母」を読む</h3><p>75%や77%という数字は、条件を満たした受講生だけを数えたものが含まれます。全国平均18.7%（2025年度）と単純に比べず、「自分がその条件を満たす学習を続けられるか」で判断してください。</p></div></li>
+      <li><div><h3>返金・特典は条件まで読んでから値段に入れる</h3><p>全額返金や合格特典は、テストの点数・提出物・実名公開などの条件付きです。条件を満たせそうにないなら、その特典は「ないもの」として料金を比べるのが正確です。</p></div></li>
+      <li><div><h3>最後に総額で比べる</h3><p>冊子テキストの有無、質問チケット、送料、分割手数料まで含めた総額で比較してください。最安プランの表示価格だけでは、実際に払う金額とずれることがあります。</p></div></li>
+    </ol>
+  </section>
+
+  <section aria-labelledby="h-faq">
+    <h2 id="h-faq"><span class="no">04</span>よくある質問</h2>
+    <p class="sub">宅建講座選びでよく出る疑問をまとめました。</p>
+    <details>
+      <summary>2027年の宅建試験はいつですか？</summary>
+      <p>2027年度の日程はまだ公表されていません。例年は10月の第3日曜日に実施され、申込は7月ごろです。講座はすでに2027年合格目標のコースが販売されているので、早めに始めるほど学習期間を長く取れます。</p>
+    </details>
+    <details>
+      <summary>合格率が一番高い講座を選べばいいですか？</summary>
+      <p>おすすめしません。各社の合格率は算出条件が異なり、フォーサイトの75.0%は条件を満たした受講生のみ、アガルートの77.01%は一発合格率の公表値、ユーキャンの48.7%は2025年度の公表値、スタディングは合格者数のみの公表です。分母が違う数字同士の順位は意味を持たないため、学び方とサポート内容で選ぶほうが確実です。</p>
+    </details>
+    <details>
+      <summary>一番安いスタディングで本当に足りますか？</summary>
+      <p>スマホで動画と問題演習を回す学習が合う人には十分な構成です。注意点は質問サポートで、講師への質問はQAチケット制（コンプリートには付属、他プランは有料オプション）です。紙のテキストが欲しい場合は冊子付版（スタンダード24,800円〜）を選んでください。</p>
+    </details>
+    <details>
+      <summary>全額返金保証がある講座は安心ですか？</summary>
+      <p>フォーサイトのバリューセット3とアガルートのフルには返金・特典の制度がありますが、どちらも条件付きです。フォーサイトは確認テスト全て100点や学力テスト上位37%など、アガルートは合格時の手続きや実名公開などが条件に含まれます。申込前に公式ページで条件を必ず確認してください。</p>
+    </details>
+    <details>
+      <summary>料金はこのページの表示で確定ですか？</summary>
+      <p>いいえ。このページの料金は2026年11月時点の各社公式表示（税込）です。キャンペーンや割引制度で変わることがあるため、申し込む直前に公式サイトで最新の価格と条件を確認してください。</p>
+    </details>
+  </section>
+
+  <div class="ad ad-wide" aria-label="広告枠">
+    <span class="ad-label">Advertisement</span>
+    <p>広告枠（プレースホルダ）<br>ここに広告が表示されます</p>
+  </div>
+
+  <section aria-labelledby="h-sources">
+    <h2 id="h-sources"><span class="no">05</span>出典・更新情報</h2>
+    <p class="sub">料金・合格実績・条件は2026年11月時点の各社公式表示を、第三者の比較記事でも確認して掲載しています。最終更新：2026年12月20日。</p>
+    <ul class="sources">
+      <li>スタディング公式 宅建士講座：<a href="https://studying.jp/takken/" target="_blank" rel="noopener">https://studying.jp/takken/</a>（価格ページ：<a href="https://studying.jp/takken/price.html" target="_blank" rel="noopener">https://studying.jp/takken/price.html</a>）</li>
+      <li>フォーサイト公式 宅建士講座：<a href="https://www.foresight.jp/takken/" target="_blank" rel="noopener">https://www.foresight.jp/takken/</a></li>
+      <li>アガルート公式 入門カリキュラム：<a href="https://www.agaroot.jp/takken/cr01/" target="_blank" rel="noopener">https://www.agaroot.jp/takken/cr01/</a></li>
+      <li>マイナビニュース資格 宅建通信講座比較（ユーキャンの料金・合格率の確認に使用）：<a href="https://shikaku.news.mynavi.jp/takken/" target="_blank" rel="noopener">https://shikaku.news.mynavi.jp/takken/</a></li>
+    </ul>
+    <p class="tbl-foot">※ 本ページは講座選びの参考情報であり、合格を保証するものではありません。料金・特典・返金条件は変更される場合があります。申込前に各公式サイトで最新情報をご確認ください。</p>
+  </section>
+
+</div>
+
+<div class="page" id="page-boki" hidden>
+
+  <section class="hero">
+    <p class="crumb">資格えらび / <b>簿記</b> / 通信講座比較</p>
+    <h1>簿記通信講座メモ<br>3級・2級セット中心に4社比較</h1>
+    <p class="lede">簿記は3級だけなら数千円から始められますが、就職・転職で効くのは2級まで取ったときです。このページは「3級から2級までまとめて学ぶ」前提で主要4社の公式表示を並べ、セット料金・質問回数・紙教材の有無を整理したメモです。</p>
+    <dl class="props">
+      <div><dt>対象試験</dt><dd>日商簿記検定 3級・2級 <span class="chip">統一試験は年3回／ネット試験は随時</span></dd></div>
+      <div><dt>比較する講座</dt><dd><span class="chip">スタディング</span><span class="chip">フォーサイト</span><span class="chip">クレアール</span><span class="chip">ユーキャン</span></dd></div>
+      <div><dt>価格の確認時点</dt><dd>2026年12月15日時点の各社公式表示（税込）。割引・キャンペーンで変わるため、申込前に公式で再確認してください</dd></div>
+      <div><dt>最終更新</dt><dd>2026年12月20日</dd></div>
+    </dl>
+
+    <div class="callout" role="note">
+      <p><b>合格率の数字は、そのまま比べられません。</b>フォーサイトの2級75.7%は受講生アンケート等に基づく公表値で条件があります。スタディングは合格率ではなく合格報告数（2025年度1,231名）、ユーキャンは3級の合格者数（10年間で10,365名）の公表で、クレアールは公式サイトに合格率の数値掲載がありません。分母の取り方が各社で違うので、このページでは順位付けをせず、公表の形を併記しています。</p>
+    </div>
+  </section>
+
+  <section aria-labelledby="h-compare-boki">
+    <h2 id="h-compare-boki"><span class="no">01</span>比較表</h2>
+    <p class="sub">気になる条件のタグを押すと、表と下の講座詳細が絞り込まれます。表の見出し（料金・合格実績）でも並べ替えできます。</p>
+
+    <div class="filters" role="group" aria-label="条件で絞り込む">
+      <button type="button" data-filter="all" aria-pressed="true">すべて</button>
+      <button type="button" data-filter="price" aria-pressed="false">価格が安い順</button>
+      <button type="button" data-filter="rate" aria-pressed="false">合格率を公表</button>
+      <button type="button" data-filter="paper" aria-pressed="false">紙テキストあり</button>
+      <button type="button" data-filter="phone" aria-pressed="false">スマホ完結</button>
+    </div>
+    <p class="filter-note" aria-live="polite"></p>
+
+    <table>
+      <caption>簿記通信講座4社の料金・合格実績・サポート比較（2026年12月15日時点・税込）</caption>
+      <thead>
+        <tr>
+          <th scope="col">講座</th>
+          <th scope="col"><button type="button" data-sort="price">最安プラン ↕</button></th>
+          <th scope="col">3・2級セット／主力プラン</th>
+          <th scope="col"><button type="button" data-sort="rate">合格実績（公表値） ↕</button></th>
+          <th scope="col">質問サポート</th>
+          <th scope="col">向いている人</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr data-price="3850" data-rate="" data-tags="phone">
+          <th scope="row">スタディング<small>スマホ動画＋問題集</small></th>
+          <td data-label="最安プラン"><span class="price num">3,850<small>円</small></span><span class="rate-note">3級合格コース</span></td>
+          <td data-label="主力プラン">3級・2級セット <span class="num">21,800</span>円<span class="rate-note">2級のみは19,800円</span></td>
+          <td data-label="合格実績"><span class="rate num">合格報告 1,231名</span><span class="rate-note">2025年度。合格率は非公表</span></td>
+          <td data-label="質問">Q&amp;Aチケット10枚<span class="rate-note">3・2級セットに付属</span></td>
+          <td data-label="向いている人">費用を抑え、スマホで3級から2級まで一気に進めたい人</td>
+        </tr>
+        <tr data-price="14800" data-rate="75.7" data-tags="rate paper phone">
+          <th scope="row">フォーサイト<small>フルカラーテキスト＋eラーニング</small></th>
+          <td data-label="最安プラン"><span class="price num">14,800<small>円</small></span><span class="rate-note">デジタルプラン（3・2級＋過去問、紙なし）</span></td>
+          <td data-label="主力プラン">バリューセット2 <span class="num">41,800</span>円<span class="rate-note">紙教材付き。送料別</span></td>
+          <td data-label="合格実績"><span class="rate num">2級 75.7%</span><span class="rate-note">受講生の公表値で、集計条件があります。全国平均とは単純比較できません</span></td>
+          <td data-label="質問">デジタルプランは15回<span class="rate-note">バリューセットは回数無制限</span></td>
+          <td data-label="向いている人">紙テキストと質問無制限で学びたい人、画面だけで安く済ませたい人</td>
+        </tr>
+        <tr data-price="44660" data-rate="" data-tags="paper">
+          <th scope="row">クレアール<small>Web講義＋製本教材</small></th>
+          <td data-label="最安プラン"><span class="price num">44,660<small>円</small></span><span class="rate-note">3・2級マスターの12月割引価格（期間限定）</span></td>
+          <td data-label="主力プラン">3・2級マスター <span class="num">58,000</span>円<span class="rate-note">一般価格。割引は月ごとに変わります</span></td>
+          <td data-label="合格実績"><span class="rate num">公式数値の掲載なし</span><span class="rate-note">合格率・合格者数の公式掲載を確認できませんでした</span></td>
+          <td data-label="質問">回数無制限</td>
+          <td data-label="向いている人">質問を遠慮なくしたい人、答練・模試まで含む一式が欲しい人</td>
+        </tr>
+        <tr data-price="39000" data-rate="" data-tags="paper">
+          <th scope="row">ユーキャン<small>紙テキスト＋添削の通信教育</small></th>
+          <td data-label="最安プラン"><span class="price num">39,000<small>円</small></span><span class="rate-note">3級講座（一括払い）</span></td>
+          <td data-label="主力プラン">3級39,000円＋2級49,000円＝<span class="num">88,000</span>円<span class="rate-note">セット販売はなく、級ごとに申込</span></td>
+          <td data-label="合格実績"><span class="rate num">3級 10,365名</span><span class="rate-note">過去10年間の合格者数。合格率は非公表</span></td>
+          <td data-label="質問">1日3問まで＋添削<span class="rate-note">3級は添削4回、2級は5回</span></td>
+          <td data-label="向いている人">紙のテキストと添削で、自分のペースで着実に進めたい人</td>
+        </tr>
+      </tbody>
+    </table>
+    <p class="tbl-foot">※ 合格率は各社の算出条件が異なるため、単純な高低比較はできません。合格者数のみの公表や、数値掲載のない講座もあります。料金は2026年12月15日時点の公式表示（税込）で、割引・キャンペーンにより変わります。クレアールの44,660円は12月の期間限定割引価格です。</p>
+  </section>
+
+  <section aria-labelledby="h-courses-boki">
+    <h2 id="h-courses-boki"><span class="no">02</span>講座ごとの詳細</h2>
+    <p class="sub">プランの内訳と、割引の「期間限定」まで含めて書いています。</p>
+
+    <article class="course" data-tags="phone">
+      <div class="course-head"><h3>スタディング</h3><span class="tagline">3・2級セット21,800円、スマホで完結する低価格セット</span></div>
+      <p class="course-tags"><span class="chip green">スマホ完結</span><span class="chip">Q&amp;Aチケット10枚（セット）</span></p>
+      <dl class="plans">
+        <div><dt>3級合格コース</dt><dd class="num">3,850円</dd></div>
+        <div><dt>2級合格コース</dt><dd class="num">19,800円</dd></div>
+        <div><dt>3級・2級セットコース</dt><dd class="num">21,800円</dd></div>
+      </dl>
+      <ul class="facts">
+        <li><span class="k">学び方</span><span>スマホの動画講義＋問題集が中心。紙のテキストは付かない</span></li>
+        <li><span class="k">質問</span><span>講師への質問はQ&amp;Aチケット制。3・2級セットには10枚付属</span></li>
+        <li><span class="k">合格実績</span><span>2025年度の合格報告1,231名を公表。合格率は公表していない</span></li>
+        <li><span class="k">選び方</span><span>3級だけ3,850円で試してから2級に進む買い方もできる</span></li>
+      </ul>
+      <p class="fit"><b>向いている人：</b>とにかく費用を抑えたい人、スキマ時間にスマホで仕訳練習を回したい人。紙に書き込みながら学びたい人は、別途テキストを用意するか紙教材のある講座が合います。</p>
+      <div class="course-foot">
+        <a class="cta" href="https://studying.jp/boki/" target="_blank" rel="noopener">公式サイトで確認</a>
+        <a class="src-link" href="https://studying.jp/boki/" target="_blank" rel="noopener">出典：スタディング公式 簿記講座ページ</a>
+      </div>
+    </article>
+
+    <article class="course" data-tags="rate paper phone">
+      <div class="course-head"><h3>フォーサイト</h3><span class="tagline">デジタル14,800円と、紙＋質問無制限のバリューセット</span></div>
+      <p class="course-tags"><span class="chip">デジタルプランは紙なし</span><span class="chip">バリューセットは質問無制限</span><span class="chip amber">送料別（バリューセット）</span></p>
+      <dl class="plans">
+        <div><dt>デジタルプラン（3・2級＋過去問）</dt><dd class="num">14,800円</dd></div>
+        <div><dt>バリューセット2（紙教材付き）</dt><dd class="num">41,800円 <small>／送料別</small></dd></div>
+      </dl>
+      <ul class="facts">
+        <li><span class="k">学び方</span><span>フルカラーテキスト＋eラーニング。デジタルプランは同じ内容を画面だけで提供</span></li>
+        <li><span class="k">質問</span><span>デジタルプランは15回まで、バリューセットは回数無制限</span></li>
+        <li><span class="k">合格実績</span><span>2級受講生合格率75.7%を公表。集計条件があるため全国平均とは単純比較できない</span></li>
+        <li><span class="k">注意点</span><span>受講期間は目標試験に連動するので、申込時期と受験時期のずれに注意</span></li>
+      </ul>
+      <p class="fit"><b>向いている人：</b>合格点主義の絞り込んだテキストで効率よく進めたい人。安さならデジタルプラン、紙と質問無制限ならバリューセット2、と目的で選べます。</p>
+      <div class="course-foot">
+        <a class="cta" href="https://www.foresight.jp/boki/" target="_blank" rel="noopener">公式サイトで確認</a>
+        <a class="src-link" href="https://www.foresight.jp/boki/" target="_blank" rel="noopener">出典：フォーサイト公式 簿記講座ページ</a>
+      </div>
+    </article>
+
+    <article class="course" data-tags="paper">
+      <div class="course-head"><h3>クレアール</h3><span class="tagline">質問無制限と答練・模試まで含むマスターコース</span></div>
+      <p class="course-tags"><span class="chip">質問無制限</span><span class="chip">製本教材付き</span><span class="chip amber">割引は期間限定</span></p>
+      <dl class="plans">
+        <div><dt>3・2級マスター（一般価格）</dt><dd class="num">58,000円</dd></div>
+        <div><dt>3・2級マスター（12月割引）</dt><dd class="num">44,660円 <small>／期間限定</small></dd></div>
+      </dl>
+      <ul class="facts">
+        <li><span class="k">学び方</span><span>Web講義＋製本教材（テキスト・問題集・講義ノート）</span></li>
+        <li><span class="k">質問</span><span>回数無制限</span></li>
+        <li><span class="k">合格実績</span><span>公式サイトに合格率の数値掲載なし</span></li>
+        <li><span class="k">注意点</span><span>割引価格は月ごとに変わる期間限定表示。申込月の価格を公式で確認を</span></li>
+      </ul>
+      <p class="fit"><b>向いている人：</b>分からないところを何度でも聞きたい人、直前答練・公開模試まで含めた一式で仕上げたい人。合格率の公表がない分、教材とサポート内容で判断する講座です。</p>
+      <div class="course-foot">
+        <a class="cta" href="https://www.crear-ac.co.jp/boki" target="_blank" rel="noopener">公式サイトで確認</a>
+        <a class="src-link" href="https://www.crear-ac.co.jp/boki" target="_blank" rel="noopener">出典：クレアール公式 簿記検定講座ページ</a>
+      </div>
+    </article>
+
+    <article class="course" data-tags="paper">
+      <div class="course-head"><h3>ユーキャン</h3><span class="tagline">級ごとに申し込む、紙テキスト＋添削の王道スタイル</span></div>
+      <p class="course-tags"><span class="chip">紙テキスト</span><span class="chip">添削あり</span><span class="chip amber">セット販売なし</span></p>
+      <dl class="plans">
+        <div><dt>簿記3級講座（一括）</dt><dd class="num">39,000円</dd></div>
+        <div><dt>簿記2級講座（一括）</dt><dd class="num">49,000円</dd></div>
+        <div><dt>3級＋2級の合計</dt><dd class="num">88,000円</dd></div>
+      </dl>
+      <ul class="facts">
+        <li><span class="k">学び方</span><span>紙のメインテキスト3冊＋副教材が中心。動画講義やWEBテストも併用できる</span></li>
+        <li><span class="k">質問・添削</span><span>質問は1日3問まで。添削は3級4回、2級5回</span></li>
+        <li><span class="k">合格実績</span><span>3級は過去10年間で10,365名の合格者を公表。合格率は公表していない</span></li>
+        <li><span class="k">注意点</span><span>3・2級セットがないため、2級まで取ると合計88,000円と4社で最も高い</span></li>
+      </ul>
+      <p class="fit"><b>向いている人：</b>紙で読み、添削の締切でペースを作りたい人。ただし2級まで一気に取る前提なら、セット価格のある他社との差額は事前に把握しておくべきです。</p>
+      <div class="course-foot">
+        <a class="cta" href="https://www.u-can.co.jp/course/data/in_html/61/" target="_blank" rel="noopener">公式サイトで確認</a>
+        <a class="src-link" href="https://www.u-can.co.jp/course/data/in_html/61/" target="_blank" rel="noopener">出典：ユーキャン公式 簿記2級講座ページ</a>
+      </div>
+    </article>
+  </section>
+
+  <section aria-labelledby="h-guide-boki">
+    <h2 id="h-guide-boki"><span class="no">03</span>選び方ガイド</h2>
+    <p class="sub">迷ったら、この順番で決めると失敗しにくいです。</p>
+    <ol class="guide">
+      <li><div><h3>まず「2級まで取るか」を決める</h3><p>3級だけなら数千円の講座で十分な場合もあります。就職・転職や経理の仕事を目指すなら2級までが目安で、その場合は3・2級セットの総額で比べるのが正確です。</p></div></li>
+      <li><div><h3>仕訳の練習方法で選ぶ</h3><p>簿記は手を動かす量がものを言います。スマホで反復するタイプ（スタディング、フォーサイトのデジタルプラン）か、紙に書き込むタイプ（ユーキャン、クレアール、バリューセット）か、自分が続くほうを選んでください。</p></div></li>
+      <li><div><h3>質問回数の上限を確認する</h3><p>チケット制・回数制限のある講座は、つまずきが多いと追加費用や我慢が発生します。無制限（フォーサイトのバリューセット、クレアール）や1日3問まで（ユーキャン）はその心配がありません。</p></div></li>
+      <li><div><h3>合格率の数字は「公表の形」を読む</h3><p>75.7%という数字には集計条件があり、合格者数のみの公表や数値掲載なしの講座もあります。数字の大小ではなく、教材とサポートが自分に合うかで判断してください。</p></div></li>
+      <li><div><h3>割引価格は期限まで読んでから値段に入れる</h3><p>クレアールの割引のように月替わりの期間限定価格は、申し込む月で金額が変わります。送料や分割手数料まで含めた総額で比較してください。</p></div></li>
+    </ol>
+  </section>
+
+  <section aria-labelledby="h-faq-boki">
+    <h2 id="h-faq-boki"><span class="no">04</span>よくある質問</h2>
+    <p class="sub">簿記講座選びでよく出る疑問をまとめました。</p>
+    <details>
+      <summary>3級を飛ばして2級から始められますか？</summary>
+      <p>受験資格の制限はないので可能ですが、2級は3級の内容を前提にしています。未経験なら3・2級セットで順に学ぶほうが結果的に早いことが多く、セット価格も単体合計より安く設定されています。</p>
+    </details>
+    <details>
+      <summary>スタディングの3・2級セットで本当に足りますか？</summary>
+      <p>スマホで動画と問題演習を回す学習が合う人には十分な構成です。注意点は紙テキストが付かないことと、講師への質問がQ&amp;Aチケット制（3・2級セットに10枚付属）なことです。なお画面だけならフォーサイトのデジタルプラン（14,800円）のほうが安いので、価格だけで比べる場合はそちらも確認してください。</p>
+    </details>
+    <details>
+      <summary>合格率75.7%のフォーサイトが一番受かりやすいですか？</summary>
+      <p>そうとは言えません。この数字は集計条件のある受講生の公表値で、全国平均や他社の数字（合格者数のみの公表、数値掲載なし）とは分母が違います。教材の作りと質問サポートで選ぶほうが確実です。</p>
+    </details>
+    <details>
+      <summary>クレアールの44,660円はいつでも申し込めますか？</summary>
+      <p>いいえ。44,660円は12月の期間限定割引価格で、一般価格は58,000円です。割引率は月ごとに変わるため、申し込む月の価格を公式サイトで確認してください。</p>
+    </details>
+    <details>
+      <summary>料金はこのページの表示で確定ですか？</summary>
+      <p>いいえ。このページの料金は2026年12月15日時点の各社公式表示（税込）です。キャンペーンや割引制度で変わることがあるため、申し込む直前に公式サイトで最新の価格と条件を確認してください。</p>
+    </details>
+  </section>
+
+  <div class="ad ad-wide" aria-label="広告枠">
+    <span class="ad-label">Advertisement</span>
+    <p>広告枠（プレースホルダ）<br>ここに広告が表示されます</p>
+  </div>
+
+  <section aria-labelledby="h-sources-boki">
+    <h2 id="h-sources-boki"><span class="no">05</span>出典・更新情報</h2>
+    <p class="sub">料金・合格実績・条件は2026年12月15日時点の各社公式表示を、第三者の比較記事でも確認して掲載しています。最終更新：2026年12月20日。</p>
+    <ul class="sources">
+      <li>スタディング公式 簿記講座：<a href="https://studying.jp/boki/" target="_blank" rel="noopener">https://studying.jp/boki/</a></li>
+      <li>フォーサイト公式 簿記講座：<a href="https://www.foresight.jp/boki/" target="_blank" rel="noopener">https://www.foresight.jp/boki/</a></li>
+      <li>クレアール公式 簿記検定講座：<a href="https://www.crear-ac.co.jp/boki" target="_blank" rel="noopener">https://www.crear-ac.co.jp/boki</a></li>
+      <li>ユーキャン公式 簿記2級講座：<a href="https://www.u-can.co.jp/course/data/in_html/61/" target="_blank" rel="noopener">https://www.u-can.co.jp/course/data/in_html/61/</a></li>
+      <li>マイナビニュース資格 簿記の通信講座比較（料金・合格実績の確認に使用）：<a href="https://shikaku.news.mynavi.jp/boki/" target="_blank" rel="noopener">https://shikaku.news.mynavi.jp/boki/</a></li>
+    </ul>
+    <p class="tbl-foot">※ 本ページは講座選びの参考情報であり、合格を保証するものではありません。料金・特典・割引条件は変更される場合があります。申込前に各公式サイトで最新情報をご確認ください。</p>
+  </section>
+
+</div>
+
+<div class="page" id="page-fp" hidden>
+
+  <section class="hero">
+    <p class="crumb">資格えらび / <b>FP</b> / 通信講座比較</p>
+    <h1>FP通信講座メモ<br>2級を目指す4社比較</h1>
+    <p class="lede">FP2級は、誰でもいきなり受けられる試験ではありません。3級に合格しているか、AFP認定研修を修了していることが受検資格になります。このページは、その「受検資格の取り方」まで含めて主要4社の公式表示を並べたメモです。</p>
+    <dl class="props">
+      <div><dt>対象試験</dt><dd>2級FP技能検定 <span class="chip">受検資格：3級合格 または AFP認定研修修了 など</span></dd></div>
+      <div><dt>前年度の実績</dt><dd>日本FP協会 2026年度 学科合格率 <span class="num">50.36%</span></dd></div>
+      <div><dt>比較する講座</dt><dd><span class="chip">スタディング</span><span class="chip">フォーサイト</span><span class="chip">アガルート</span><span class="chip">ユーキャン</span></dd></div>
+      <div><dt>価格の確認時点</dt><dd>2026年12月15日時点の各社公式表示（税込）。キャンペーンで変わるため、申込前に公式で再確認してください</dd></div>
+      <div><dt>最終更新</dt><dd>2026年12月20日</dd></div>
+    </dl>
+
+    <div class="callout" role="note">
+      <p><b>まず受検資格を確認してください。</b>FP2級は3級合格かAFP認定研修の修了などが受検資格です。フォーサイトのバリューセットとユーキャンはAFP認定研修に対応しているので、3級なしで2級を受けられます。スタディングとアガルートはAFP認定研修に非対応のため、先に3級に合格するルートが前提です。また合格率の数字も算出条件が各社で違うので、このページでは順位付けをせず条件を併記しています。</p>
+    </div>
+  </section>
+
+  <section aria-labelledby="h-compare-fp">
+    <h2 id="h-compare-fp"><span class="no">01</span>比較表</h2>
+    <p class="sub">気になる条件のタグを押すと、表と下の講座詳細が絞り込まれます。表の見出し（料金・合格実績）でも並べ替えできます。</p>
+
+    <div class="filters" role="group" aria-label="条件で絞り込む">
+      <button type="button" data-filter="all" aria-pressed="true">すべて</button>
+      <button type="button" data-filter="price" aria-pressed="false">価格が安い順</button>
+      <button type="button" data-filter="rate" aria-pressed="false">合格率を公表</button>
+      <button type="button" data-filter="paper" aria-pressed="false">紙テキストあり</button>
+      <button type="button" data-filter="afp" aria-pressed="false">AFP認定研修対応</button>
+    </div>
+    <p class="filter-note" aria-live="polite"></p>
+
+    <table>
+      <caption>FP2級通信講座4社の料金・合格実績・AFP認定研修対応の比較（2026年12月15日時点・税込）</caption>
+      <thead>
+        <tr>
+          <th scope="col">講座</th>
+          <th scope="col"><button type="button" data-sort="price">最安プラン ↕</button></th>
+          <th scope="col">主力プラン</th>
+          <th scope="col"><button type="button" data-sort="rate">合格実績（公表値） ↕</button></th>
+          <th scope="col">AFP認定研修・質問</th>
+          <th scope="col">向いている人</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr data-price="29700" data-rate="" data-tags="phone">
+          <th scope="row">スタディング<small>スマホ・PC完結、冊子なし</small></th>
+          <td data-label="最安プラン"><span class="price num">29,700<small>円</small></span><span class="rate-note">2級合格コース</span></td>
+          <td data-label="主力プラン">3級・2級セット <span class="num">31,900</span>円</td>
+          <td data-label="合格実績"><span class="rate num">合格で3,000円分ギフト</span><span class="rate-note">合格率の公表値は確認できず。特典は条件あり</span></td>
+          <td data-label="AFP・質問">AFP認定研修は非対応<span class="rate-note">3級合格者向け。質問はQ&amp;Aチケット制</span></td>
+          <td data-label="向いている人">3級に合格済みで、費用を抑えてスマホで2級を取りたい人</td>
+        </tr>
+        <tr data-price="19800" data-rate="86.05" data-tags="rate paper afp phone">
+          <th scope="row">フォーサイト<small>フルカラーテキスト＋eラーニング</small></th>
+          <td data-label="最安プラン"><span class="price num">19,800<small>円</small></span><span class="rate-note">デジタルプラン（AFP認定研修の対象外）</span></td>
+          <td data-label="主力プラン">バリューセット1 <span class="num">62,800</span>円／2 <span class="num">65,800</span>円<span class="rate-note">送料別</span></td>
+          <td data-label="合格実績"><span class="rate num">学科 86.05%・実技 93.02%</span><span class="rate-note">2026年4〜8月の受講生アンケートによる公表値</span></td>
+          <td data-label="AFP・質問">バリューセットはAFP認定研修対応<span class="rate-note">修了で3級なしに2級を受検できる</span></td>
+          <td data-label="向いている人">3級を飛ばして2級を受けたい人、紙テキストで学びたい人</td>
+        </tr>
+        <tr data-price="49280" data-rate="91.67" data-tags="rate paper phone">
+          <th scope="row">アガルート<small>オンライン講義＋フォロー制度</small></th>
+          <td data-label="最安プラン"><span class="price num">49,280<small>円</small></span><span class="rate-note">2級合格カリキュラム／ライト</span></td>
+          <td data-label="主力プラン">2級合格カリキュラム／フル<span class="rate-note">合格で全額返金かお祝い金1万円（条件あり）</span></td>
+          <td data-label="合格実績"><span class="rate num">91.67%</span><span class="rate-note">2024年5月試験・有料受講生アンケート回答者で算出</span></td>
+          <td data-label="AFP・質問">AFP認定研修は非対応<span class="rate-note">3級合格が前提。質問はライト10回まで</span></td>
+          <td data-label="向いている人">3級合格済みで、答練や合格特典まで含めて任せたい人</td>
+        </tr>
+        <tr data-price="64000" data-rate="" data-tags="paper afp">
+          <th scope="row">ユーキャン<small>紙テキスト6冊＋添削の通信教育</small></th>
+          <td data-label="最安プラン"><span class="price num">64,000<small>円</small></span><span class="rate-note">ファイナンシャルプランナー（FP）講座</span></td>
+          <td data-label="主力プラン">模擬試験つき <span class="num">66,000</span>円</td>
+          <td data-label="合格実績"><span class="rate num">15,937名</span><span class="rate-note">過去10年間（2015〜2024年）の合格者数。合格率は非公表</span></td>
+          <td data-label="AFP・質問">AFP認定研修対応<span class="rate-note">課題修了で2級の受検資格が得られる。質問は1日3問まで</span></td>
+          <td data-label="向いている人">紙のテキストと添削で、3級なしに2級を目指したい人</td>
+        </tr>
+      </tbody>
+    </table>
+    <p class="tbl-foot">※ 合格率は各社の算出条件が異なるため、単純な高低比較はできません（フォーサイトは受講生アンケート、アガルートは有料受講生アンケート回答者、ユーキャンは合格者数のみの公表です）。日本FP協会2026年度の学科合格率は50.36%です。料金は2026年12月15日時点の公式表示（税込）で、キャンペーンにより変わります。</p>
+  </section>
+
+  <section aria-labelledby="h-courses-fp">
+    <h2 id="h-courses-fp"><span class="no">02</span>講座ごとの詳細</h2>
+    <p class="sub">AFP認定研修への対応と、返金・特典の「条件」まで含めて書いています。</p>
+
+    <article class="course" data-tags="phone">
+      <div class="course-head"><h3>スタディング</h3><span class="tagline">3級合格者向けの、スマホ完結・低価格講座</span></div>
+      <p class="course-tags"><span class="chip green">スマホ完結</span><span class="chip amber">AFP認定研修は非対応</span><span class="chip">合格で3,000円分ギフト</span></p>
+      <dl class="plans">
+        <div><dt>2級合格コース</dt><dd class="num">29,700円</dd></div>
+        <div><dt>3級・2級セットコース</dt><dd class="num">31,900円</dd></div>
+      </dl>
+      <ul class="facts">
+        <li><span class="k">学び方</span><span>スマホ・PCの動画講義＋WEBテキスト。冊子テキストは付かない</span></li>
+        <li><span class="k">受検資格</span><span>AFP認定研修に非対応のため、2級を受けるには先に3級合格などが必要</span></li>
+        <li><span class="k">質問</span><span>講師への質問はQ&amp;Aチケット制</span></li>
+        <li><span class="k">特典</span><span>2級合格で3,000円分のデジタルギフト（条件あり）</span></li>
+      </ul>
+      <p class="fit"><b>向いている人：</b>すでに3級に合格していて、費用を抑えて2級を取りたい人。3級未合格の人は、セットで3級から受ける前提になる点を先に理解しておく必要があります。</p>
+      <div class="course-foot">
+        <a class="cta" href="https://studying.jp/fp/" target="_blank" rel="noopener">公式サイトで確認</a>
+        <a class="src-link" href="https://studying.jp/fp/" target="_blank" rel="noopener">出典：スタディング公式 FP講座ページ</a>
+      </div>
+    </article>
+
+    <article class="course" data-tags="rate paper afp phone">
+      <div class="course-head"><h3>フォーサイト</h3><span class="tagline">バリューセット修了で、3級なしに2級を受検できる</span></div>
+      <p class="course-tags"><span class="chip green">AFP認定研修対応（バリューセット）</span><span class="chip">紙テキスト</span><span class="chip amber">デジタルプランはAFP対象外</span></p>
+      <dl class="plans">
+        <div><dt>デジタルプラン</dt><dd class="num">19,800円</dd></div>
+        <div><dt>バリューセット1</dt><dd class="num">62,800円 <small>／送料別</small></dd></div>
+        <div><dt>バリューセット2</dt><dd class="num">65,800円 <small>／送料別</small></dd></div>
+      </dl>
+      <ul class="facts">
+        <li><span class="k">学び方</span><span>フルカラーテキスト＋eラーニング。デジタルプランは画面中心</span></li>
+        <li><span class="k">受検資格</span><span>バリューセットはAFP認定研修対応で、修了すれば3級なしに2級を受検できる。デジタルプランは対象外</span></li>
+        <li><span class="k">合格実績</span><span>2026年4〜8月の受講生アンケートで学科86.05%・実技93.02%を公表</span></li>
+        <li><span class="k">注意点</span><span>安いデジタルプランでは受検資格が得られない。3級未合格ならバリューセットが前提</span></li>
+      </ul>
+      <p class="fit"><b>向いている人：</b>3級を飛ばして2級を受けたい人、合格点主義のテキストで効率よく進めたい人。プラン選びで「受検資格が付くかどうか」が分かれる点が最大の注意点です。</p>
+      <div class="course-foot">
+        <a class="cta" href="https://www.foresight.jp/fp/" target="_blank" rel="noopener">公式サイトで確認</a>
+        <a class="src-link" href="https://www.foresight.jp/fp/" target="_blank" rel="noopener">出典：フォーサイト公式 FP講座ページ</a>
+      </div>
+    </article>
+
+    <article class="course" data-tags="rate paper phone">
+      <div class="course-head"><h3>アガルート</h3><span class="tagline">合格特典のあるフルと、費用を抑えたライト</span></div>
+      <p class="course-tags"><span class="chip">オンライン講義</span><span class="chip amber">AFP認定研修は非対応</span><span class="chip amber">合格特典はフルのみ・条件あり</span></p>
+      <dl class="plans">
+        <div><dt>2級合格カリキュラム／ライト</dt><dd class="num">49,280円</dd></div>
+        <div><dt>2級合格カリキュラム／フル</dt><dd class="num">公式で確認 <small>／答練・特訓付き</small></dd></div>
+      </dl>
+      <ul class="facts">
+        <li><span class="k">学び方</span><span>オンライン講義＋テキスト＋過去問演習。フルは答練・特訓講座まで含む</span></li>
+        <li><span class="k">受検資格</span><span>AFP認定研修に非対応のため、2級を受けるには先に3級合格などが必要</span></li>
+        <li><span class="k">合格実績</span><span>91.67%（2024年5月試験・有料受講生アンケート回答者で算出）</span></li>
+        <li><span class="k">合格特典</span><span>フル受講生が合格した場合、全額返金かお祝い金1万円のいずれか（条件あり）</span></li>
+      </ul>
+      <p class="fit"><b>向いている人：</b>3級に合格済みで、演習やフォローまで一式任せたい人。合格率91.67%はアンケート回答者ベースの数字なので、全国平均50.36%（学科・2026年度）と単純に比べないでください。</p>
+      <div class="course-foot">
+        <a class="cta" href="https://www.agaroot.jp/fp/column/online-school-comparison/" target="_blank" rel="noopener">公式サイトで確認</a>
+        <a class="src-link" href="https://www.agaroot.jp/fp/column/online-school-comparison/" target="_blank" rel="noopener">出典：アガルート公式 FP通信講座比較ページ</a>
+      </div>
+    </article>
+
+    <article class="course" data-tags="paper afp">
+      <div class="course-head"><h3>ユーキャン</h3><span class="tagline">紙テキスト6冊と添削で、受検資格まで取れる講座</span></div>
+      <p class="course-tags"><span class="chip green">AFP認定研修対応</span><span class="chip">紙テキスト6冊</span><span class="chip">添削あり</span></p>
+      <dl class="plans">
+        <div><dt>ファイナンシャルプランナー（FP）講座</dt><dd class="num">64,000円</dd></div>
+        <div><dt>模擬試験つき</dt><dd class="num">66,000円</dd></div>
+      </dl>
+      <ul class="facts">
+        <li><span class="k">学び方</span><span>紙のテキスト6冊が中心。動画講義やWEBテストも併用できる</span></li>
+        <li><span class="k">受検資格</span><span>AFP認定研修対応。指定課題を修了すれば3級なしに2級を受検できる</span></li>
+        <li><span class="k">質問・添削</span><span>質問は1日3問まで。添削課題あり</span></li>
+        <li><span class="k">合格実績</span><span>過去10年間（2015〜2024年）で15,937名の合格者を公表。合格率は公表していない</span></li>
+      </ul>
+      <p class="fit"><b>向いている人：</b>紙で読み、添削の締切でペースを作りながら、3級なしに2級を目指したい人。スマホだけで完結させたい人には教材の持ち運びが負担になるかもしれません。</p>
+      <div class="course-foot">
+        <a class="cta" href="https://www.u-can.co.jp/course/data/in_html/50/" target="_blank" rel="noopener">公式サイトで確認</a>
+        <a class="src-link" href="https://www.u-can.co.jp/course/data/in_html/50/" target="_blank" rel="noopener">出典：ユーキャン公式 FP講座ページ</a>
+      </div>
+    </article>
+  </section>
+
+  <section aria-labelledby="h-guide-fp">
+    <h2 id="h-guide-fp"><span class="no">03</span>選び方ガイド</h2>
+    <p class="sub">迷ったら、この順番で決めると失敗しにくいです。</p>
+    <ol class="guide">
+      <li><div><h3>まず受検資格を確認する</h3><p>3級に合格済みなら4社どれでも選べます。未合格で実務経験もないなら、AFP認定研修対応のフォーサイト（バリューセット）かユーキャンを選ぶか、先に3級を受けるルートになります。</p></div></li>
+      <li><div><h3>プラン単位でAFP対応かを見る</h3><p>同じ会社でも、フォーサイトのデジタルプランのようにAFP認定研修の対象外プランがあります。「会社が対応」ではなく「申し込むプランが対応」かを確認してください。</p></div></li>
+      <li><div><h3>学ぶ場所を決める</h3><p>スキマ時間中心ならスマホ完結型（スタディング、アガルート、フォーサイトのデジタルプラン）。机でじっくりなら紙テキスト型（ユーキャン、フォーサイトのバリューセット）が続きやすいです。</p></div></li>
+      <li><div><h3>合格率の数字は「分母」を読む</h3><p>86%や91%という数字は受講生アンケートの回答者ベースです。日本FP協会2026年度の学科合格率50.36%と単純に比べず、教材とサポートで判断してください。</p></div></li>
+      <li><div><h3>返金・特典は条件まで読んでから値段に入れる</h3><p>全額返金や合格ギフトは手続きなどの条件付きです。条件を満たせそうにないなら、その特典は「ないもの」として料金を比べるのが正確です。</p></div></li>
+    </ol>
+  </section>
+
+  <section aria-labelledby="h-faq-fp">
+    <h2 id="h-faq-fp"><span class="no">04</span>よくある質問</h2>
+    <p class="sub">FP講座選びでよく出る疑問をまとめました。</p>
+    <details>
+      <summary>FP3級を持っていなくても2級を受けられますか？</summary>
+      <p>AFP認定研修を修了すれば受けられます。フォーサイトのバリューセットとユーキャンはAFP認定研修に対応しているので、講座を修了すれば3級なしで2級の受検資格が得られます。スタディングとアガルートは非対応のため、先に3級合格が必要です。</p>
+    </details>
+    <details>
+      <summary>一番安いフォーサイトのデジタルプランで受検資格は取れますか？</summary>
+      <p>取れません。デジタルプラン（19,800円）はAFP認定研修の対象外です。3級未合格の人がフォーサイトで受検資格まで取るなら、バリューセット1（62,800円）か2（65,800円）が前提になります。</p>
+    </details>
+    <details>
+      <summary>合格率91.67%のアガルートが一番受かりやすいですか？</summary>
+      <p>そうとは言えません。この数字は2024年5月試験の有料受講生アンケート回答者で算出したもので、フォーサイトの学科86.05%・実技93.02%（2026年4〜8月の受講生アンケート）とも分母が違います。日本FP協会2026年度の学科合格率は50.36%です。</p>
+    </details>
+    <details>
+      <summary>AFPまで取るならどの講座がいいですか？</summary>
+      <p>AFP認定には2級合格に加えてAFP認定研修の修了が必要です。フォーサイトのバリューセットとユーキャンは研修を兼ねているので、2級合格後にAFP登録へ進めます。非対応の講座で合格した場合は、別途AFP認定研修を受ける必要があります。</p>
+    </details>
+    <details>
+      <summary>料金はこのページの表示で確定ですか？</summary>
+      <p>いいえ。このページの料金は2026年12月15日時点の各社公式表示（税込）です。キャンペーンや割引制度で変わることがあるため、申し込む直前に公式サイトで最新の価格と条件を確認してください。</p>
+    </details>
+  </section>
+
+  <div class="ad ad-wide" aria-label="広告枠">
+    <span class="ad-label">Advertisement</span>
+    <p>広告枠（プレースホルダ）<br>ここに広告が表示されます</p>
+  </div>
+
+  <section aria-labelledby="h-sources-fp">
+    <h2 id="h-sources-fp"><span class="no">05</span>出典・更新情報</h2>
+    <p class="sub">料金・合格実績・条件は2026年12月15日時点の各社公式表示を、第三者の比較記事でも確認して掲載しています。最終更新：2026年12月20日。</p>
+    <ul class="sources">
+      <li>スタディング公式 FP講座：<a href="https://studying.jp/fp/" target="_blank" rel="noopener">https://studying.jp/fp/</a></li>
+      <li>フォーサイト公式 FP講座：<a href="https://www.foresight.jp/fp/" target="_blank" rel="noopener">https://www.foresight.jp/fp/</a></li>
+      <li>アガルート公式 FP通信講座比較：<a href="https://www.agaroot.jp/fp/column/online-school-comparison/" target="_blank" rel="noopener">https://www.agaroot.jp/fp/column/online-school-comparison/</a></li>
+      <li>ユーキャン公式 FP講座：<a href="https://www.u-can.co.jp/course/data/in_html/50/" target="_blank" rel="noopener">https://www.u-can.co.jp/course/data/in_html/50/</a></li>
+    </ul>
+    <p class="tbl-foot">※ 本ページは講座選びの参考情報であり、合格を保証するものではありません。料金・特典・返金条件は変更される場合があります。申込前に各公式サイトで最新情報をご確認ください。</p>
+  </section>
+
+</div>
+
+</main>
+
+<aside>
+  <div class="ad" aria-label="広告枠">
+    <span class="ad-label">Advertisement</span>
+    <p>広告枠（プレースホルダ）<br>ここに広告が表示されます</p>
+  </div>
+  <nav class="toc" data-toc="takken" aria-label="このページの目次">
+    <p>目次</p>
+    <a href="#h-compare">01 比較表</a>
+    <a href="#h-courses">02 講座ごとの詳細</a>
+    <a href="#h-guide">03 選び方ガイド</a>
+    <a href="#h-faq">04 よくある質問</a>
+    <a href="#h-sources">05 出典・更新情報</a>
+  </nav>
+  <nav class="toc" data-toc="boki" aria-label="このページの目次" hidden>
+    <p>目次</p>
+    <a href="#h-compare-boki">01 比較表</a>
+    <a href="#h-courses-boki">02 講座ごとの詳細</a>
+    <a href="#h-guide-boki">03 選び方ガイド</a>
+    <a href="#h-faq-boki">04 よくある質問</a>
+    <a href="#h-sources-boki">05 出典・更新情報</a>
+  </nav>
+  <nav class="toc" data-toc="fp" aria-label="このページの目次" hidden>
+    <p>目次</p>
+    <a href="#h-compare-fp">01 比較表</a>
+    <a href="#h-courses-fp">02 講座ごとの詳細</a>
+    <a href="#h-guide-fp">03 選び方ガイド</a>
+    <a href="#h-faq-fp">04 よくある質問</a>
+    <a href="#h-sources-fp">05 出典・更新情報</a>
+  </nav>
+</aside>
+</div>
+
+<footer>
+  <div class="wrap">
+    <p><b>資格えらび</b> — 資格講座の比較メモ</p>
+    <p>宅建・簿記・FP（公開中）／ITパスポート（準備中）</p>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var pages={};
+  ['takken','boki','fp'].forEach(function(id){pages[id]=document.getElementById('page-'+id);});
+  var navBtns=[].slice.call(document.querySelectorAll('nav.cats>button[data-page]'));
+  var tocs=[].slice.call(document.querySelectorAll('.toc[data-toc]'));
+  var titles={
+    takken:'宅建通信講座の比較メモ（2027年合格目標）｜資格えらび',
+    boki:'簿記通信講座の比較メモ（3級・2級）｜資格えらび',
+    fp:'FP通信講座の比較メモ（2級）｜資格えらび'
+  };
+  function show(id,scroll){
+    if(!pages[id])id='takken';
+    Object.keys(pages).forEach(function(k){pages[k].hidden=(k!==id);});
+    navBtns.forEach(function(b){
+      if(b.dataset.page===id)b.setAttribute('aria-current','page');
+      else b.removeAttribute('aria-current');
+    });
+    tocs.forEach(function(t){t.hidden=(t.dataset.toc!==id);});
+    document.title=titles[id];
+    if(scroll)window.scrollTo(0,0);
+  }
+  navBtns.forEach(function(b){
+    b.addEventListener('click',function(){
+      show(b.dataset.page,true);
+      try{history.replaceState(null,'','#'+b.dataset.page);}catch(e){}
+    });
+  });
+  var brand=document.querySelector('[data-page-link]');
+  if(brand)brand.addEventListener('click',function(e){
+    e.preventDefault();show('takken',true);
+    try{history.replaceState(null,'','#takken');}catch(err){}
+  });
+  function fromHash(){
+    var h=(location.hash||'').replace('#','');
+    if(pages[h])show(h,false);
+  }
+  window.addEventListener('hashchange',fromHash);
+  fromHash();
+
+  var notes={
+    all:'4講座すべてを表示しています。',
+    price:'最安プランの安い順に並べ替えました（税込）。',
+    rate:'合格率を公表している講座です。算出条件が各社で違うため、数字の単純比較はできません。',
+    paper:'紙のテキストが付く、または有料オプションで付けられる講座です。',
+    phone:'スマホ中心で学習を完結できる講座です。',
+    afp:'AFP認定研修に対応し、修了で3級なしに2級を受検できる講座です（対象プランに限ります）。'
+  };
+  Object.keys(pages).forEach(function(id){
+    var page=pages[id];
+    var buttons=[].slice.call(page.querySelectorAll('.filters button'));
+    var rows=[].slice.call(page.querySelectorAll('tbody tr'));
+    var cards=[].slice.call(page.querySelectorAll('.course'));
+    var note=page.querySelector('.filter-note');
+    function sortRows(key,dir){
+      if(!rows.length)return;
+      var tbody=rows[0].parentNode;
+      rows.slice().sort(function(a,b){
+        var av=a.dataset[key]===''?null:parseFloat(a.dataset[key]);
+        var bv=b.dataset[key]===''?null:parseFloat(b.dataset[key]);
+        if(av===null&&bv===null)return 0;
+        if(av===null)return 1;
+        if(bv===null)return -1;
+        return (av-bv)*dir;
+      }).forEach(function(r){tbody.appendChild(r);});
+    }
+    function apply(filter){
+      buttons.forEach(function(b){b.setAttribute('aria-pressed',String(b.dataset.filter===filter));});
+      if(filter==='price')sortRows('price',1);
+      rows.forEach(function(r){
+        r.hidden=!(filter==='all'||filter==='price'||(r.dataset.tags||'').split(' ').indexOf(filter)>-1);
+      });
+      cards.forEach(function(c){
+        c.hidden=!(filter==='all'||filter==='price'||(c.dataset.tags||'').split(' ').indexOf(filter)>-1);
+      });
+      if(note)note.textContent=notes[filter]||'';
+    }
+    buttons.forEach(function(b){b.addEventListener('click',function(){apply(b.dataset.filter);});});
+    var sortDir={price:1,rate:-1};
+    [].slice.call(page.querySelectorAll('[data-sort]')).forEach(function(btn){
+      btn.addEventListener('click',function(){
+        var key=btn.dataset.sort;
+        sortRows(key,sortDir[key]);
+        sortDir[key]*=-1;
+        if(note)note.textContent=key==='price'
+          ?'最安プランの価格で並べ替えました。もう一度押すと逆順になります。'
+          :'公表合格率で並べ替えました。算出条件が各社で違うため、順位として読まないでください。';
+      });
+    });
+    if(note)note.textContent=notes.all;
+  });
+})();
+</script>
+</body>
+</html>

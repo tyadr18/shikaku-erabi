@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://tyadr18.github.io/shikaku-erabi/sitemap.xml
